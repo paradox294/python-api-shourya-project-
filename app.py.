@@ -1,0 +1,11 @@
+import requests
+
+url="https://api.example.com/data"
+
+response=requests.get(url, timeout=10)
+
+if response.status_code == 200:
+
+data=response.json()
+ 
+print("Name:", data.get("name")) print("Description:", data.get("description")) print("Version:", data.get("version"))
